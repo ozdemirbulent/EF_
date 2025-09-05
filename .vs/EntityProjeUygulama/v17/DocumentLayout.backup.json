@@ -1,0 +1,90 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\EXCALIBUR\\OneDrive\\Masa\u00FCst\u00FC\\c#\\EntityProjeUygulama\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{964649D2-5039-4602-9F8D-44C4F4A20ADF}|EntityProjeUygulama\\EntityProjeUygulama.csproj|C:\\Users\\EXCALIBUR\\OneDrive\\Masa\u00FCst\u00FC\\c#\\EntityProjeUygulama\\entityprojeuygulama\\frmgiris.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{964649D2-5039-4602-9F8D-44C4F4A20ADF}|EntityProjeUygulama\\EntityProjeUygulama.csproj|solutionrelative:entityprojeuygulama\\frmgiris.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{964649D2-5039-4602-9F8D-44C4F4A20ADF}|EntityProjeUygulama\\EntityProjeUygulama.csproj|c:\\users\\excalibur\\onedrive\\masa\u00FCst\u00FC\\c#\\entityprojeuygulama\\entityprojeuygulama\\frmgiris.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{964649D2-5039-4602-9F8D-44C4F4A20ADF}|EntityProjeUygulama\\EntityProjeUygulama.csproj|solutionrelative:entityprojeuygulama\\frmgiris.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{964649D2-5039-4602-9F8D-44C4F4A20ADF}|EntityProjeUygulama\\EntityProjeUygulama.csproj|C:\\Users\\EXCALIBUR\\OneDrive\\Masa\u00FCst\u00FC\\c#\\EntityProjeUygulama\\entityprojeuygulama\\frm\u0130statistik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{964649D2-5039-4602-9F8D-44C4F4A20ADF}|EntityProjeUygulama\\EntityProjeUygulama.csproj|solutionrelative:entityprojeuygulama\\frm\u0130statistik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{964649D2-5039-4602-9F8D-44C4F4A20ADF}|EntityProjeUygulama\\EntityProjeUygulama.csproj|C:\\Users\\EXCALIBUR\\OneDrive\\Masa\u00FCst\u00FC\\c#\\EntityProjeUygulama\\entityprojeuygulama\\frm\u0130statistik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{964649D2-5039-4602-9F8D-44C4F4A20ADF}|EntityProjeUygulama\\EntityProjeUygulama.csproj|solutionrelative:entityprojeuygulama\\frm\u0130statistik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmGiris.cs",
+              "DocumentMoniker": "C:\\Users\\EXCALIBUR\\OneDrive\\Masa\u00FCst\u00FC\\c#\\EntityProjeUygulama\\EntityProjeUygulama\\FrmGiris.cs",
+              "RelativeDocumentMoniker": "EntityProjeUygulama\\FrmGiris.cs",
+              "ToolTip": "C:\\Users\\EXCALIBUR\\OneDrive\\Masa\u00FCst\u00FC\\c#\\EntityProjeUygulama\\EntityProjeUygulama\\FrmGiris.cs",
+              "RelativeToolTip": "EntityProjeUygulama\\FrmGiris.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-05T18:10:41.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmGiris.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\EXCALIBUR\\OneDrive\\Masa\u00FCst\u00FC\\c#\\EntityProjeUygulama\\EntityProjeUygulama\\FrmGiris.cs",
+              "RelativeDocumentMoniker": "EntityProjeUygulama\\FrmGiris.cs",
+              "ToolTip": "C:\\Users\\EXCALIBUR\\OneDrive\\Masa\u00FCst\u00FC\\c#\\EntityProjeUygulama\\EntityProjeUygulama\\FrmGiris.cs [Design]",
+              "RelativeToolTip": "EntityProjeUygulama\\FrmGiris.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-05T18:02:03.577Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Frm\u0130statistik.cs",
+              "DocumentMoniker": "C:\\Users\\EXCALIBUR\\OneDrive\\Masa\u00FCst\u00FC\\c#\\EntityProjeUygulama\\EntityProjeUygulama\\Frm\u0130statistik.cs",
+              "RelativeDocumentMoniker": "EntityProjeUygulama\\Frm\u0130statistik.cs",
+              "ToolTip": "C:\\Users\\EXCALIBUR\\OneDrive\\Masa\u00FCst\u00FC\\c#\\EntityProjeUygulama\\EntityProjeUygulama\\Frm\u0130statistik.cs",
+              "RelativeToolTip": "EntityProjeUygulama\\Frm\u0130statistik.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwBcAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-05T14:40:27.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Frm\u0130statistik.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\EXCALIBUR\\OneDrive\\Masa\u00FCst\u00FC\\c#\\EntityProjeUygulama\\EntityProjeUygulama\\Frm\u0130statistik.cs",
+              "RelativeDocumentMoniker": "EntityProjeUygulama\\Frm\u0130statistik.cs",
+              "ToolTip": "C:\\Users\\EXCALIBUR\\OneDrive\\Masa\u00FCst\u00FC\\c#\\EntityProjeUygulama\\EntityProjeUygulama\\Frm\u0130statistik.cs [Design]",
+              "RelativeToolTip": "EntityProjeUygulama\\Frm\u0130statistik.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-05T14:36:46.056Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

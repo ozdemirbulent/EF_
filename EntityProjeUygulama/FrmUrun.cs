@@ -36,7 +36,7 @@ namespace EntityProjeUygulama
         private void btnekle_Click(object sender, EventArgs e)
         {
             TBLURUN t = new TBLURUN();
-            
+
             t.URUNAD = txtad.Text;
             t.MARKA = txtmarka.Text;
             t.STOK = short.Parse(txtstok.Text);
@@ -65,7 +65,7 @@ namespace EntityProjeUygulama
             var URUN = db.TBLURUN.Find(X);
             db.TBLURUN.Remove(URUN);
             db.SaveChanges();
-            MessageBox.Show("seçili veri silindi");
+            MessageBox.Show("silme işlemi başarılı", "OK", MessageBoxButtons.OK, MessageBoxIcon.Warning);
         }
 
         private void btngüncelle_Click(object sender, EventArgs e)

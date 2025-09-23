@@ -17,13 +17,16 @@ namespace EntityProjeUygulama
             InitializeComponent();
         }
 
+        DbEntityUrunEntities db = new DbEntityUrunEntities();
         private void button1_Click(object sender, EventArgs e)
         {
-            DbEntityUrunEntities db = new DbEntityUrunEntities();
-            var sorgu = (from x in db.TBLADMİN
-                         where x.KULLANICI == textBox1.Text && x.SİFRE
-                         == textBox2.Text
-                         select x);
+
+             var sorgu = (from x in db.TBLADMİN
+                          where x.KULLANICI == textBox1.Text && x.SİFRE
+                          == textBox2.Text
+                          select x);
+            
+        /*    var result = db.TBLADMİN.Where(x => x.KULLANICI == textBox1.Text && x.SİFRE == textBox2.Text).ToList();*/
 
             if (sorgu.Any())
             {
